@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" height="120" role="img" aria-label="AmirAli Programmer Footer">
+  <defs>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="foot-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="foot-clip">
+      <rect x="8" y="4" width="1184" height="112" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#foot-clip)">
+    <rect x="8" y="4" width="1184" height="112" fill="#090d16"/>
+    <!-- Wave layers -->
+    <path d="M0 58 Q 200 18 420 56 T 860 52 T 1200 44 L 1200 120 L 0 120 Z" fill="url(#wave-2)"/>
+    <path d="M0 74 Q 260 36 560 72 T 1040 60 L 1200 66 L 1200 120 L 0 120 Z" fill="url(#wave-1)"/>
+    <path d="M0 58 Q 200 18 420 56 T 860 52 T 1200 44" fill="none" stroke="url(#foot-line)" stroke-width="1.4"/>
+
+    <!-- Sign-off text -->
+    <text x="600" y="76" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#e2e8f0" letter-spacing="3.2">BUILD  ·  OPTIMIZE  ·  SHIP</text>
+    <text x="600" y="98" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8" letter-spacing="1.4">© AmirAli Programmer  —  github.com/AmirAli-Programmer</text>
+  </g>
+</svg>
