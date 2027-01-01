@@ -95,7 +95,33 @@
 
 <br/>
 
-## `04` · Profile Architecture & Roadmap
+## `04` · Featured Project
+
+<div align="center">
+
+<a href="https://github.com/AmirAli-Programmer/craving-pizza">
+  <img src="https://raw.githubusercontent.com/AmirAli-Programmer/craving-pizza/main/docs/banner.svg" width="100%" alt="Craving Pizza — Artisan Pizza Ordering Web Application" />
+</a>
+
+<br/>
+
+**[`Craving Pizza`](https://github.com/AmirAli-Programmer/craving-pizza)** — Interactive Persian RTL Pizza Ordering Web App with ballistic topping scatter, RTL slide-to-bag gesture, **3D folding pizza box packing & curved fly-to-bag animation**, and persistent shopping bag.
+
+<a href="https://github.com/AmirAli-Programmer/craving-pizza">
+  <img src="https://img.shields.io/badge/View%20Project-craving--pizza-E8451C?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="View craving-pizza" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
+
+## `05` · Profile Architecture & Roadmap
 
 <div align="center">
 
@@ -104,7 +130,7 @@
 | **Core Foundations** | `ACTIVE` | Strengthening algorithms, systems programming (`C` / `C++`) & clean code |
 | **Web Engineering** | `ACTIVE` | Building structured, responsive interfaces with `HTML5` & `CSS3` |
 | **AI & Automation** | `ACTIVE` | Designing smart workflows and practical tools powered by `Python` |
-| **Open-Source Projects** | `INCOMING` | First wave of public repositories & showcase projects coming soon |
+| **Open-Source Projects** | `ACTIVE` | First showcase project live: [**`craving-pizza`**](https://github.com/AmirAli-Programmer/craving-pizza) |
 
 </div>
 
@@ -124,7 +150,7 @@
 
 <br/>
 
-## `05` · Contribution Activity
+## `06` · Contribution Activity
 
 <div align="center">
   <picture>
@@ -144,7 +170,7 @@
 
 <br/>
 
-## `06` · Connect & Collaborate
+## `07` · Connect & Collaborate
 
 <div align="center">
 
