@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="100%" height="198" role="img" aria-label="Core Languages: Python, C++, C, HTML5, CSS3">
+  <defs>
+    <linearGradient id="ts-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ts-shell" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.38"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="8" y="8" width="1184" height="182" rx="16" fill="#0b1120" stroke="url(#ts-shell)" stroke-width="1.2"/>
+
+  <!-- Subtle header strip -->
+  <text x="34" y="34" class="mono" font-size="11" fill="#64748b" letter-spacing="2">CORE STACK // PRIMARY LANGUAGES</text>
+  <text x="1166" y="34" text-anchor="end" class="mono" font-size="11" fill="#38bdf8" letter-spacing="1.4">05 MODULES LOADED</text>
+  <line x1="34" y1="45" x2="1166" y2="45" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Module 1: Python -->
+  <g transform="translate(34, 60)">
+    <rect width="212" height="110" rx="12" fill="url(#ts-bg)" stroke="#38bdf8" stroke-opacity="0.36" stroke-width="1.1"/>
+    <rect x="0" y="106" width="212" height="4" rx="2" fill="#38bdf8"/>
+    <!-- Geometric Emblem -->
+    <rect x="18" y="18" width="44" height="44" rx="10" fill="#1e3a5f" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="40" y="46" text-anchor="middle" class="mono" font-size="16" font-weight="800" fill="#facc15">Py</text>
+    <text x="74" y="38" class="sans" font-size="18" font-weight="700" fill="#f1f5f9">Python</text>
+    <text x="74" y="55" class="mono" font-size="10" fill="#38bdf8" letter-spacing="0.9">AI · AUTO · BACKEND</text>
+    <text x="18" y="88" class="mono" font-size="11" fill="#94a3b8">Scripting &amp; smart systems</text>
+  </g>
+
+  <!-- Module 2: C++ -->
+  <g transform="translate(264, 60)">
+    <rect width="212" height="110" rx="12" fill="url(#ts-bg)" stroke="#818cf8" stroke-opacity="0.36" stroke-width="1.1"/>
+    <rect x="0" y="106" width="212" height="4" rx="2" fill="#818cf8"/>
+    <rect x="18" y="18" width="44" height="44" rx="10" fill="#1e1b4b" fill-opacity="0.65" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="40" y="45" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#a5b4fc">C++</text>
+    <text x="74" y="38" class="sans" font-size="18" font-weight="700" fill="#f1f5f9">C++</text>
+    <text x="74" y="55" class="mono" font-size="10" fill="#818cf8" letter-spacing="0.9">SYSTEMS · ALGORITHMS</text>
+    <text x="18" y="88" class="mono" font-size="11" fill="#94a3b8">High-performance core</text>
+  </g>
+
+  <!-- Module 3: C -->
+  <g transform="translate(494, 60)">
+    <rect width="212" height="110" rx="12" fill="url(#ts-bg)" stroke="#a855f7" stroke-opacity="0.36" stroke-width="1.1"/>
+    <rect x="0" y="106" width="212" height="4" rx="2" fill="#a855f7"/>
+    <rect x="18" y="18" width="44" height="44" rx="10" fill="#2e1065" fill-opacity="0.55" stroke="#a855f7" stroke-opacity="0.5"/>
+    <text x="40" y="47" text-anchor="middle" class="mono" font-size="19" font-weight="800" fill="#d8b4fe">C</text>
+    <text x="74" y="38" class="sans" font-size="18" font-weight="700" fill="#f1f5f9">C</text>
+    <text x="74" y="55" class="mono" font-size="10" fill="#c084fc" letter-spacing="0.9">LOW-LEVEL · MEMORY</text>
+    <text x="18" y="88" class="mono" font-size="11" fill="#94a3b8">Foundational engineering</text>
+  </g>
+
+  <!-- Module 4: HTML5 -->
+  <g transform="translate(724, 60)">
+    <rect width="212" height="110" rx="12" fill="url(#ts-bg)" stroke="#f97316" stroke-opacity="0.36" stroke-width="1.1"/>
+    <rect x="0" y="106" width="212" height="4" rx="2" fill="#f97316"/>
+    <rect x="18" y="18" width="44" height="44" rx="10" fill="#431407" fill-opacity="0.6" stroke="#f97316" stroke-opacity="0.5"/>
+    <text x="40" y="45" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#fdba74">&lt;/&gt;</text>
+    <text x="74" y="38" class="sans" font-size="18" font-weight="700" fill="#f1f5f9">HTML5</text>
+    <text x="74" y="55" class="mono" font-size="10" fill="#fb923c" letter-spacing="0.9">SEMANTIC · WEB</text>
+    <text x="18" y="88" class="mono" font-size="11" fill="#94a3b8">Structured web architecture</text>
+  </g>
+
+  <!-- Module 5: CSS3 -->
+  <g transform="translate(954, 60)">
+    <rect width="212" height="110" rx="12" fill="url(#ts-bg)" stroke="#06b6d4" stroke-opacity="0.36" stroke-width="1.1"/>
+    <rect x="0" y="106" width="212" height="4" rx="2" fill="#06b6d4"/>
+    <rect x="18" y="18" width="44" height="44" rx="10" fill="#083344" fill-opacity="0.6" stroke="#06b6d4" stroke-opacity="0.5"/>
+    <text x="40" y="45" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#67e8f9">{#}</text>
+    <text x="74" y="38" class="sans" font-size="18" font-weight="700" fill="#f1f5f9">CSS3</text>
+    <text x="74" y="55" class="mono" font-size="10" fill="#22d3ee" letter-spacing="0.9">STYLING · MOTION</text>
+    <text x="18" y="88" class="mono" font-size="11" fill="#94a3b8">Responsive modern UI</text>
+  </g>
+</svg>
