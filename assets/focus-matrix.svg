@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="100%" height="264" role="img" aria-label="Engineering Domains and Focus Areas">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="line-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="line-indigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="line-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="line-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.1"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Row 1 -->
+  <!-- Card 1: Full-Stack -->
+  <g transform="translate(8, 8)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-cyan)"/>
+    <!-- Icon box -->
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#0ea5e9" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+      <path d="M2 17l10 5 10-5"/>
+      <path d="M2 12l10 5 10-5"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">Full-Stack Development</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="1">MODULE 01 // END-TO-END</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Architecting complete software systems from UI to server.</text>
+  </g>
+
+  <!-- Card 2: Frontend / Web -->
+  <g transform="translate(410, 8)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-indigo)"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#6366f1" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <rect x="2" y="3" width="20" height="18" rx="2"/>
+      <path d="M2 9h20"/>
+      <path d="M9 15l-2 2 2 2"/>
+      <path d="M15 15l2 2-2 2"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">Frontend &amp; Web UI</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#818cf8" letter-spacing="1">MODULE 02 // INTERFACES</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Responsive layouts, clean design systems &amp; smooth UX.</text>
+  </g>
+
+  <!-- Card 3: Backend / API -->
+  <g transform="translate(812, 8)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-violet)"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#9333ea" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <rect x="2" y="3" width="20" height="7" rx="1.5"/>
+      <rect x="2" y="14" width="20" height="7" rx="1.5"/>
+      <circle cx="6.5" cy="6.5" r="0.8" fill="#c084fc"/>
+      <circle cx="6.5" cy="17.5" r="0.8" fill="#c084fc"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">Backend &amp; APIs</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#c084fc" letter-spacing="1">MODULE 03 // SERVICES</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Clean server-side logic, APIs &amp; scalable data flows.</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Card 4: Mobile App -->
+  <g transform="translate(8, 140)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-emerald)"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <rect x="6" y="2" width="12" height="20" rx="2"/>
+      <line x1="12" y1="18" x2="12.01" y2="18"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">Mobile Applications</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#34d399" letter-spacing="1">MODULE 04 // MOBILE</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Fast, intuitive mobile experiences built for real users.</text>
+  </g>
+
+  <!-- Card 5: AI / ML / Automation -->
+  <g transform="translate(410, 140)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-cyan)"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#0ea5e9" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <circle cx="12" cy="12" r="3"/>
+      <circle cx="5" cy="5" r="2"/>
+      <circle cx="19" cy="5" r="2"/>
+      <circle cx="5" cy="19" r="2"/>
+      <circle cx="19" cy="19" r="2"/>
+      <path d="M6.5 6.5L10 10M17.5 6.5L14 10M6.5 17.5L10 14M17.5 17.5L14 14"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">AI / ML &amp; Automation</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="1">MODULE 05 // INTELLIGENCE</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Intelligent scripts, ML exploration &amp; workflow automation.</text>
+  </g>
+
+  <!-- Card 6: DevOps / Systems -->
+  <g transform="translate(812, 140)">
+    <rect width="380" height="116" rx="14" fill="url(#card-bg)" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="3" rx="1.5" fill="url(#line-indigo)"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#6366f1" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.4"/>
+    <g fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(32, 34)">
+      <path d="M4 17l6-6-6-6"/>
+      <line x1="12" y1="19" x2="20" y2="19"/>
+    </g>
+    <text x="80" y="42" class="sans" font-size="16" font-weight="700" fill="#f1f5f9">DevOps &amp; Systems</text>
+    <text x="80" y="61" class="mono" font-size="10.5" fill="#818cf8" letter-spacing="1">MODULE 06 // ENGINEERING</text>
+    <text x="22" y="95" class="sans" font-size="12.5" fill="#94a3b8">Performance tuning, low-level logic &amp; reliable tooling.</text>
+  </g>
+</svg>
